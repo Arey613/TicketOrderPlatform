@@ -23,6 +23,7 @@ Entries are grouped by module, then by change type. Within each change type, ent
 - TICKET_PLATFORM#13 - add my orders cross-component specification
 - TICKET_PLATFORM#14 - add owned event deletion specification
 - TICKET_PLATFORM#15 - add customer order cancellation specification
+- TICKET_PLATFORM#16 - add assistant service design plan
 
 ### Changed
 
